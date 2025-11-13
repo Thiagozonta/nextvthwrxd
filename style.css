@@ -1,0 +1,246 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap')('https://fonts.google.com/share?selection.family=Quicksand:wght@300..700');
+
+body {
+    background: linear-gradient(to bottom, #B20FDA, #1A0662, #000000);
+    min-height: 100vh;
+    margin: 0;
+    color: #fff;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    
+
+    header {
+      background-color: #111;
+      padding: 20px;
+    }
+
+    
+
+    .filmes {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background-color: #1A0662;
+      padding: 20px;
+      border-radius: 12px;
+      width: 300px;
+      box-shadow: 0 0 15px #B20FDA;
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.4);
+}
+
+
+}
+    video {
+      width: 100%;
+      border-radius: 8px;
+      quality: high;
+    }
+
+    h2 {
+      color: #fff;
+    }
+
+    p {
+      color: #ccc;
+    }
+
+}
+
+header {
+    padding: 28px 0;
+}
+
+#container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+#topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+
+}
+input[type="text"] {
+    border-radius: 5rem;
+    background:#a200ff7c;
+    opacity: 70%;
+    width: 50%;
+    outline: none;
+    flex-basis: 100%;
+    padding: 1rem;
+    border:none;
+    border: 1px solid transparent;
+    color: rgb(0, 0, 0);
+    transition: all 0.2s ease-in-out;
+    }
+
+input:focus{
+    border: 1px solid #9901ffb9;
+    box-shadow: 0px 0px 100px rgba;    
+
+
+
+}
+.card-principal {
+    width: 950px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    border-radius: 12px;
+    max-width: 100%;
+    box-shadow: 0 0 15px #B20FDA;
+    opacity: 0.9;
+}
+.card-principal:hover {
+    transform: scale(1.02);
+    transition: transform 1s ease-in-out;
+}
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.texto-logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.texto-logo .logo {
+    font-size: 28px;
+    margin: 0;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.texto-logo .tagline {
+    margin: 2px 0 0 0;
+    font-size: 14px;
+    color: rgba(255,255,255,0.85);
+    font-weight: 300;
+    border: #fff;
+    letter-spacing: 3px;
+    animation-iteration-count: infinite;
+    
+    transition: 0.8s;
+    
+}
+#header h1:hover {
+    letter-spacing: 3px;
+    transition: 0.8s;
+
+}
+
+.logo-img {
+    width: 56px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+nav #navegacao {
+   list-style: none;
+    margin: 0;
+    padding: 10;
+    display: flex;
+    gap: 18px;
+    align-items: center;
+    font-family:'quicksand', sans-serif ;
+}
+ 
+#navegacao li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 3px 12px;
+    border-radius: 8px;
+    transition: background 180ms ease, transform 120ms ease;
+}
+
+#navegacao li a:hover {
+    background: rgb(120, 3, 230);
+    transform: translateY(-2px);
+    transition-duration: 1.5s;
+}
+#texto-premium {
+    font-size: 143px;
+    color: #ffdd00;
+    font-weight: 600;
+}
+.main-content {
+    padding: 20px 0;
+}
+
+main {
+    padding: 25px 0;
+}
+h1{
+    text-align: center;
+    width: 100%;
+    margin-top: 20px;
+    font-size: 36px;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    
+    
+}
+
+
+
+.card .thumb {
+  width: 100%;
+  /* altura fixa para encaixar no card — ajuste conforme necessário */
+  height: 170px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Ajustes responsivos */
+@media (max-width: 700px) {
+    #topo {
+        flex-direction: column;
+        align-items: center;
+    }
+    nav #navegacao {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin-top: 12px;
+        gap: 10px;
+    }
+    .brand-text .logo {
+        font-size: 22px;
+    }
+    .logo-img {
+        width: 48px;
+    }
+}
